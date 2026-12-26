@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,700&family=Parisienne&family=Montserrat:wght@400;500;600;700&display=swap');
 
 :root{
@@ -13,6 +14,18 @@
 }
 .dark{
     --main-bg : #5C2965;
+=======
+:root{
+    --bg-color:rgb(251,251,175);
+    --text-color : black;
+    --component-bg: white;
+    --perc-color : rgb(255, 255, 25);
+    --box-shadow: rgb(130, 130, 130);
+    --a-hover: #fad43b;
+}
+.dark{
+    --bg-color : black;
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
     --text-color: white;
     --component-bg: #f6c90e;
     --perc-color : rgb(254, 254, 139);
@@ -20,6 +33,7 @@
     --a-hover: black;
 
 }
+<<<<<<< HEAD
 h1, h2, h3 {
     font-family: 'Parisienne', cursive;
 }
@@ -34,21 +48,43 @@ button{
     padding: 10px;
 }
 #theme{
+=======
+
+*{
+    font-family:Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+}
+
+#theme{
+    border: solid 1px rgba(173, 173, 173) ;
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
     border-radius: 50%;
     height: 40px;
     width: 40px;
 }
+<<<<<<< HEAD
 #theme:hover, button:hover{
     background-color: var(--button-hover) ;
 }
 body{
     background-color: var(--main-bg);
+=======
+#theme:hover{
+    background-color: rgb(0, 0, 0);
+}
+body{
+    background-color: var(--bg-color);
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
     margin: 0px;
     padding-top: 100px;
 }
 .nav{
+<<<<<<< HEAD
     background: var(--text-color-1);
     color: var(--text-color-2);
+=======
+    background: var(--component-bg);
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
     height: 8vh;
     padding: 20px 40px;
     width: 97%;
@@ -63,7 +99,11 @@ body{
 }
 .navLinks{
     display: flex;
+<<<<<<< HEAD
     gap: 15px;
+=======
+    gap: 20px;
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
 }
 
 .navLinks a{
@@ -89,6 +129,7 @@ h2{
     width: 50%;
     margin-right: 10px;
 }
+<<<<<<< HEAD
 
 .rightpic img{
     height: 350px;
@@ -97,6 +138,22 @@ h2{
     right: 0;
     top: 50%;
     transform: translateY(-3%);
+=======
+.polaroid{
+    padding:16px ;
+    margin-left: 10px;
+    border-radius: 20px;
+    height: fit-content;
+    width: fit-content;
+    background-color: var(--component-bg);
+    box-shadow: 3px 3px var(--box-shadow);
+}
+.polaroid img{
+    height: 250px;
+    border-radius: 16px;
+    width:250px;
+    object-fit: cover;
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
 }
 #skillSection{
     display: flex;
@@ -228,4 +285,13 @@ footer{
 }
 a:hover{
     color: var(--a-hover);
+<<<<<<< HEAD
 }
+=======
+}
+
+
+
+
+
+>>>>>>> 5c2d7f8db0f5b8c2eb72affc590b8103f216f7d3
