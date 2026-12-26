@@ -1,16 +1,58 @@
-*{
-    font-family:Arial, Helvetica, sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,700&family=Parisienne&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root{
+    --main-bg:#F4DEE5;
+    --text-color-1 : #720E29;
+    --text-color-2: #FFE5E9;
+    --component-bg: white;
+    --button-color : #E46B9A;
+    --perc-color : rgb(255, 255, 25);
+    --box-shadow: rgb(130, 130, 130);
+    --a-hover: #fddce1ce;
+    --button-hover: #d23a63cf;
+}
+.dark{
+    --main-bg : #5C2965;
+    --text-color: white;
+    --component-bg: #f6c90e;
+    --perc-color : rgb(254, 254, 139);
+    --box-shadow :#5b656d;
+    --a-hover: black;
+
+}
+h1, h2, h3 {
+    font-family: 'Parisienne', cursive;
+}
+body, button, nav, p {
+    font-family: 'Montserrat', sans-serif;
+}
+button{
+    background-color: var(--button-color);
+    color: var(--text-color-2);
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+}
+#theme{
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+}
+#theme:hover, button:hover{
+    background-color: var(--button-hover) ;
 }
 body{
-    background-color: rgb(251, 251, 175);
+    background-color: var(--main-bg);
     margin: 0px;
     padding-top: 100px;
 }
 .nav{
-    background: #ffffff;
+    background: var(--text-color-1);
+    color: var(--text-color-2);
     height: 8vh;
-    padding: 20px;
+    padding: 20px 40px;
     width: 97%;
+    font-size: 14px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -21,21 +63,14 @@ body{
 }
 .navLinks{
     display: flex;
-    gap: 20px;
+    gap: 15px;
 }
-.nav p{
-    text-align: center;
-    background: rgb(255, 255, 41);
-    padding: 10px;
-    width: 50px;
-    border-radius:25px;
-    margin-left: 5%;
-}
+
 .navLinks a{
     padding: 10px;
 }
 h1{
-    font-size:xxx-large;
+    font-size:80px;
 }
 h2{
     font-size: xx-large;
@@ -46,28 +81,22 @@ h2{
     justify-content: space-between;
     align-items: center;
     justify-self: center;
-    width: 80%;
-    margin-top: 40px;
+    height: 75vh;
+    position: relative;
 }
 #about{
     height: fit-content;
     width: 50%;
     margin-right: 10px;
 }
-.polaroid{
-    padding:16px ;
-    margin-left: 10px;
-    border-radius: 20px;
-    height: fit-content;
-    width: fit-content;
-    background-color: #fff;
-    box-shadow: 3px 3px rgb(130, 130, 130);
-}
-.polaroid img{
-    height: 250px;
-    border-radius: 16px;
-    width:250px;
-    object-fit: cover;
+
+.rightpic img{
+    height: 350px;
+    width:350px;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-3%);
 }
 #skillSection{
     display: flex;
@@ -98,12 +127,12 @@ h2{
     border: solid 1.5px rgb(185, 185, 121);
     height: 20px;
     width: 100%;
-    background-color: #fff;
+    background-color: var(--component-bg);
     border-radius: 20px;
 }
 .percent{
     height:20px ;
-    background-color: rgb(255, 255, 25);
+    background-color: var(--perc-color);
     border-radius: 10px;   
 }
 #projectSection{
@@ -122,7 +151,7 @@ h2{
 }
 a{
     text-decoration: none;
-    color: black;
+    color: var(--text-color);
     border-radius: 30px;
 }
 
@@ -144,13 +173,13 @@ a{
 }
 
 .achievementCard{
-    background-color: white;
+    background-color: var(--component-bg);
     width: 90%;
     height: fit-content;
     padding: 20px;
     margin-bottom: 30px;
     border-radius: 25px;
-    box-shadow: 3px 3px rgb(130, 130, 130);
+    box-shadow: 3px 3px var(--box-shadow);
 }
 
 #contactSection{
@@ -165,17 +194,17 @@ a{
     display: flex;
     align-items: center;
     gap: 30px;
-    background-color: white;
+    background-color:var(--component-bg);
     width: 92.7%;
     height: fit-content;
     padding-left: 20px;
     margin-bottom: 30px;
     border-radius: 25px;
-    box-shadow: 3px 3px rgb(130, 130, 130);
+    box-shadow: 3px 3px var(--box-shadow);
 }
 
 footer{
-    background-color: #fff;
+    background-color: var(--component-bg);
     text-align: center;
     padding: 30px;
     font-weight:600;
@@ -198,10 +227,5 @@ footer{
     box-shadow: 0 0 15px 5px yellow;
 }
 a:hover{
-    color: #fad43b;
+    color: var(--a-hover);
 }
-
-
-
-
-
