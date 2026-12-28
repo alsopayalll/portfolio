@@ -2,8 +2,10 @@
 
 :root{
     --main-bg:#F4DEE5;
+    --second-bg : #5C2965;
     --text-color-1 : #720E29;
     --text-color-2: #FFE5E9;
+    --breaker-color: #F6E8E8;
     --button-color : #E46B9A;
     --a-hover: #fddce1ce;
     --button-hover: #d23a63cf;
@@ -64,7 +66,7 @@ body{
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 100;
+    z-index: 1;
 }
 .navLinks{
     display: flex;
@@ -80,8 +82,9 @@ body{
     justify-content: space-between;
     align-items: center;
     justify-self: center;
-    height: 68.5vh;
+    height: 70.5vh;
     position: relative;
+    width: 95%;
 }
 .about{
     width: 55%;
@@ -100,12 +103,19 @@ body{
 .leftpic{
     position: absolute;
     left: -20px;
-    height: 220px;
+    height: 230px;
     width :  200px;
     padding: 15px;
     background-color: white;
     transform: rotate(-15deg);
-
+    text-align: center;
+    color: var(--text-color-1);
+}
+.leftpic p{
+    font-family: 'Parisienne', cursive;
+    font-size: large;
+    margin-top: 6px;
+    font-weight: bold;
 }
 .leftpic img{
     height: 200px;
@@ -120,7 +130,6 @@ body{
 }
 .breaker{
     background-color: var(--text-color-1); 
-    width: 100vw; 
     height: fit-content;
     margin-top: 50px;
     color: var(--text-color-2);
@@ -131,6 +140,28 @@ body{
     font-size: large;
     gap: 150px;
 }
+
+#aboutSection{
+    background-color: var(--breaker-color);
+    display: flex;
+    padding: 120px 60px ;
+    justify-content: space-between;
+}
+
+.aboutbox{
+    width: 40vw;
+    color: var(--text-color-1);
+    font-weight: 500;
+
+}
+.educationbox{
+    background-color: var(--text-color-1);
+    color: var(--text-color-2);
+    height: fit-content;
+    padding: 30px;
+    border-radius: 16px;
+}
+
 #skillSection{
     display: flex;
     flex-direction: column;
